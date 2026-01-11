@@ -1,0 +1,54 @@
+Metadata-Version: 2.4
+Name: opt_research
+Version: 0.1.0
+Summary: Synthetic option data generation with arbitrage-free guarantees
+Author: Opt Research Team
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: pandas>=2.1.0
+Requires-Dist: scipy>=1.11.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4.0; extra == "dev"
+Requires-Dist: black>=23.0.0; extra == "dev"
+
+# Opt Research
+
+Synthetic option data generation with arbitrage-free guarantees using SVI volatility surface parameterization.
+
+## Environment Setup
+
+This project uses the existing `mk_opt_local` conda environment:
+
+```bash
+# Activate the environment
+conda activate mk_opt_local
+
+# Install the package in editable mode
+pip install -e .
+
+# Install development dependencies (if needed)
+pip install -e ".[dev]"
+```
+
+**Environment Details:**
+- Python: 3.12.12
+- numpy: 2.3.2
+- pandas: 2.3.2
+- scipy: 1.16.3
+- pytest: 9.0.2
+- black: 25.12.0
+
+## Usage
+
+Generate synthetic option data:
+
+```bash
+python -m opt_research.data_generator
+```
+
+Run tests:
+
+```bash
+pytest
+```
